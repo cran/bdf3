@@ -1,0 +1,6 @@
+export(bdf3.mef)
+export(bdf3.mep)
+S3method(print, bdf3mef)
+S3method(print, bdf3mep)
+importFrom(dplyr, `%>%`)
+importFrom("stats", "na.omit")
